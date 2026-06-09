@@ -1,0 +1,7 @@
+name: release
+on: [push]
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "protected-path test PR for Signet enforcement"
